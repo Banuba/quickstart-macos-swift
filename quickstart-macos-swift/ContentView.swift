@@ -17,7 +17,7 @@ struct ContentView: View {
             effectPlayerView
                 .aspectRatio(16 / 9, contentMode: .fill)
                 .onAppear {
-                    effectPlayerView.effectManager?.loadAsync("DebugWireframe")
+                    effectPlayerView.effectManager?.loadAsync("TrollGrandma")
                 }
         }
         .task {

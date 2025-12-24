@@ -7,12 +7,12 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		130CD3BD2EFBC1640052BDAB /* BanubaEffectPlayer.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 130CD3BC2EFBC1640052BDAB /* BanubaEffectPlayer.xcframework */; };
+		130CD3BE2EFBC1640052BDAB /* BanubaEffectPlayer.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 130CD3BC2EFBC1640052BDAB /* BanubaEffectPlayer.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		F4AF7D1F2BDBB6A70075C84E /* QuickStartMacOSSwiftApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4AF7D1E2BDBB6A70075C84E /* QuickStartMacOSSwiftApp.swift */; };
 		F4AF7D212BDBB6A70075C84E /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4AF7D202BDBB6A70075C84E /* ContentView.swift */; };
 		F4AF7D232BDBB6AB0075C84E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F4AF7D222BDBB6AB0075C84E /* Assets.xcassets */; };
 		F4AF7D262BDBB6AB0075C84E /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F4AF7D252BDBB6AB0075C84E /* Preview Assets.xcassets */; };
-		F4AF7D2F2BDBB8380075C84E /* BanubaEffectPlayer.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F4AF7D2E2BDBB8380075C84E /* BanubaEffectPlayer.framework */; };
-		F4AF7D302BDBB8380075C84E /* BanubaEffectPlayer.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = F4AF7D2E2BDBB8380075C84E /* BanubaEffectPlayer.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		F4AF7D332BDBBAB00075C84E /* EffectPlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4AF7D322BDBBAB00075C84E /* EffectPlayerView.swift */; };
 		F4AF7D352BDBBFE50075C84E /* BanubaClientToken.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4AF7D342BDBBFE50075C84E /* BanubaClientToken.swift */; };
 		F4AF7D372BDBC1070075C84E /* effects in Resources */ = {isa = PBXBuildFile; fileRef = F4AF7D362BDBC1070075C84E /* effects */; };
@@ -26,7 +26,7 @@
 			dstPath = "";
 			dstSubfolderSpec = 10;
 			files = (
-				F4AF7D302BDBB8380075C84E /* BanubaEffectPlayer.framework in Embed Frameworks */,
+				130CD3BE2EFBC1640052BDAB /* BanubaEffectPlayer.xcframework in Embed Frameworks */,
 			);
 			name = "Embed Frameworks";
 			runOnlyForDeploymentPostprocessing = 0;
@@ -34,16 +34,16 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		130CD3BC2EFBC1640052BDAB /* BanubaEffectPlayer.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = BanubaEffectPlayer.xcframework; path = bnb_sdk/mac/BanubaEffectPlayer.xcframework; sourceTree = "<group>"; };
 		F4AF7D1B2BDBB6A70075C84E /* quickstart-macos-swift.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "quickstart-macos-swift.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		F4AF7D1E2BDBB6A70075C84E /* QuickStartMacOSSwiftApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickStartMacOSSwiftApp.swift; sourceTree = "<group>"; };
 		F4AF7D202BDBB6A70075C84E /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		F4AF7D222BDBB6AB0075C84E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		F4AF7D252BDBB6AB0075C84E /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
 		F4AF7D272BDBB6AB0075C84E /* quickstart_macos_swift.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = quickstart_macos_swift.entitlements; sourceTree = "<group>"; };
-		F4AF7D2E2BDBB8380075C84E /* BanubaEffectPlayer.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = BanubaEffectPlayer.framework; path = bnb_sdk/mac/BanubaEffectPlayer.framework; sourceTree = "<group>"; };
 		F4AF7D322BDBBAB00075C84E /* EffectPlayerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EffectPlayerView.swift; sourceTree = "<group>"; };
 		F4AF7D342BDBBFE50075C84E /* BanubaClientToken.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BanubaClientToken.swift; sourceTree = "<group>"; };
-		F4AF7D362BDBC1070075C84E /* effects */ = {isa = PBXFileReference; lastKnownFileType = folder; name = effects; path = bnb_sdk/effects; sourceTree = "<group>"; };
+		F4AF7D362BDBC1070075C84E /* effects */ = {isa = PBXFileReference; lastKnownFileType = folder; path = effects; sourceTree = "<group>"; };
 		F4AF7D382BDBCEBE0075C84E /* Camera.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Camera.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -52,7 +52,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				F4AF7D2F2BDBB8380075C84E /* BanubaEffectPlayer.framework in Frameworks */,
+				130CD3BD2EFBC1640052BDAB /* BanubaEffectPlayer.xcframework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -103,7 +103,7 @@
 		F4AF7D2D2BDBB8380075C84E /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				F4AF7D2E2BDBB8380075C84E /* BanubaEffectPlayer.framework */,
+				130CD3BC2EFBC1640052BDAB /* BanubaEffectPlayer.xcframework */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -319,7 +319,7 @@
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"quickstart-macos-swift/Preview Content\"";
-				DEVELOPMENT_TEAM = 8W9QCBMQCU;
+				DEVELOPMENT_TEAM = "";
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
 				FRAMEWORK_SEARCH_PATHS = (
@@ -351,7 +351,7 @@
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"quickstart-macos-swift/Preview Content\"";
-				DEVELOPMENT_TEAM = 8W9QCBMQCU;
+				DEVELOPMENT_TEAM = "";
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
 				FRAMEWORK_SEARCH_PATHS = (
