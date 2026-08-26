@@ -1,6 +1,6 @@
 import AVFoundation
 
-class Camera: NSObject {
+final class Camera: NSObject, @unchecked Sendable {
     private let captureSession = AVCaptureSession()
     private var isCaptureSessionConfigured = false
     private var deviceInput: AVCaptureDeviceInput?
@@ -121,7 +121,11 @@ class Camera: NSObject {
         self.photoOutput = photoOutput
         self.videoOutput = videoOutput
         
-        photoOutput.isHighResolutionCaptureEnabled = true
+        if let maxPhotoDimensions = captureDevice.activeFormat.supportedMaxPhotoDimensions.max(by: {
+            Int64($0.width) * Int64($0.height) < Int64($1.width) * Int64($1.height)
+        }) {
+            photoOutput.maxPhotoDimensions = maxPhotoDimensions
+        }
         photoOutput.maxPhotoQualityPrioritization = .quality
         
         isCaptureSessionConfigured = true
@@ -234,7 +238,10 @@ class Camera: NSObject {
             
             let isFlashAvailable = self.deviceInput?.device.isFlashAvailable ?? false
             photoSettings.flashMode = isFlashAvailable ? .auto : .off
-            photoSettings.isHighResolutionPhotoEnabled = true
+            let maxPhotoDimensions = photoOutput.maxPhotoDimensions
+            if maxPhotoDimensions.width > 0, maxPhotoDimensions.height > 0 {
+                photoSettings.maxPhotoDimensions = maxPhotoDimensions
+            }
             photoSettings.photoQualityPrioritization = .balanced
             
             photoOutput.capturePhoto(with: photoSettings, delegate: self)
@@ -259,5 +266,4 @@ extension Camera: AVCaptureVideoDataOutputSampleBufferDelegate {
     }
 }
 
-extension CVPixelBuffer: @unchecked Sendable { }
-
+extension CVPixelBuffer: @retroactive @unchecked Sendable { }
