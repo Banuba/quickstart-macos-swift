@@ -16,6 +16,7 @@ function Effect() {
         Api.meshfxMsg("spawn", 2, 0, "!glfx_FACE");
         Api.meshfxMsg("spawn", 0, 0, "Trollma_morphing.bsm2");
         Api.meshfxMsg("spawn", 1, 0, "TrollGrandma.bsm2");
+
         self.time = (new Date()).getTime() + 3000;
         self.faceActions = [self.play];
         Api.showRecordButton();
@@ -24,11 +25,9 @@ function Effect() {
         Api.meshfxReset();
         self.init();
     };
-    this.stopSound = function () {
-    };
     this.faceActions = [];
     this.noFaceActions = [];
-    this.videoRecordStartActions = [self.stopSound];
+    this.videoRecordStartActions = [];
     this.videoRecordFinishActions = [];
     this.videoRecordDiscardActions = [this.restart];
 }
